@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
+  
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>BM Center — Página Oficial | Mecánica Automotriz en Guayaquil</title>
@@ -279,7 +280,16 @@
   gtag('js', new Date());
 
   gtag('config', 'AW-18039035332');
+  </script>
+  <!-- Etiqueta de Google Ads -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=AW-18039035332"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'AW-18039035332');
 </script>
+
 </head>
 <body>
 
@@ -635,6 +645,19 @@
     });
   });
 </script>
+<script>
+  // Etiqueta que te da Google al crear la conversión
+  var ETIQUETA_CONVERSION = "PEGAR_ETIQUETA_AQUI";
 
+  document.addEventListener("click", function (e) {
+    // Busca si lo que tocaron es un enlace a WhatsApp
+    var enlace = e.target.closest("a[href*='wa.me']");
+    if (!enlace) { return; }
+    if (ETIQUETA_CONVERSION === "PEGAR_ETIQUETA_AQUI") { return; }
+    gtag("event", "conversion", {
+      send_to: "AW-18039035332/" + ETIQUETA_CONVERSION
+    });
+  });
+</script>
 </body>
 </html>
