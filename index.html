@@ -241,7 +241,7 @@
   }
   @keyframes fadeUp{ to{ opacity:1; transform:translateY(0); } }
 
-  .reveal{
+ .reveal{
     opacity:0; transform:translateY(24px);
     transition: opacity .7s ease, transform .7s ease;
   }
@@ -278,18 +278,8 @@
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
   gtag('js', new Date());
-
-  gtag('config', 'AW-18039035332');
-  </script>
-  <!-- Etiqueta de Google Ads -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=AW-18039035332"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
   gtag('config', 'AW-18039035332');
 </script>
-
 </head>
 <body>
 
@@ -646,16 +636,17 @@
   });
 </script>
 <script>
-  // Etiqueta que te da Google al crear la conversión
-  var ETIQUETA_CONVERSION = "PEGAR_ETIQUETA_AQUI";
+  // Etiqueta de conversión que te da Google Ads (la parte después de la barra "/")
+  var ETIQUETA_CONVERSION = "AW-18039035332";
 
   document.addEventListener("click", function (e) {
     // Busca si lo que tocaron es un enlace a WhatsApp
     var enlace = e.target.closest("a[href*='wa.me']");
     if (!enlace) { return; }
-    if (ETIQUETA_CONVERSION === "PEGAR_ETIQUETA_AQUI") { return; }
+    if (ETIQUETA_CONVERSION === "AW-18039035332") { return; }
     gtag("event", "conversion", {
-      send_to: "AW-18039035332/" + ETIQUETA_CONVERSION
+      send_to: "AW-18039035332/" + ETIQUETA_CONVERSION,
+      transport_type: "beacon"
     });
   });
 </script>
